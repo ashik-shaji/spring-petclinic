@@ -6,6 +6,8 @@ target/
 !**/src/test/**/target/
 .gradle
 build/
+.allure/
+~$*.xlsx
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
